@@ -113,7 +113,7 @@ def search_products(query: str) -> dict:
                       "message": "No products found ..."}
     """
     # Split query into lowercase tokens; filter out empty strings from extra spaces
-    tokens = [t for t in query.strip().lower().split() if t]
+    tokens = [t for t in query.strip().lower().split() if t] # Case-insensitive and partial token matching
 
     if not tokens:
         return {
